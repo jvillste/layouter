@@ -362,8 +362,8 @@
             (shell-command ["left_command" "right_command"] "t" "open -a \"Google Chrome\" https://translate.google.com")
 
             ;; set keyboard brightness
-            (shell-command ["left_command" "right_command"] "j" "zsh --login -c \"$HOME/bin/kbdlight set 0\"")
-            (shell-command ["left_command" "right_command"] "k" "zsh --login -c \"$HOME/bin/kbdlight set 1\"")
+            (shell-command ["left_command" "right_command"] "j" "zsh --login -c \"$HOME/bin/set-keyboard-light-level 0\"")
+            (shell-command ["left_command" "right_command"] "k" "zsh --login -c \"$HOME/bin/set-keyboard-light-level 1\"")
 
             {:description "alternative layout",
              :manipulators (concat [{:type "basic",
