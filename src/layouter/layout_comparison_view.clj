@@ -1283,7 +1283,7 @@
 
 
 (defn optimized-layouts-comparison-view-2 []
-  (let [english-demo-text #_"kehitella varahdysliike" (exercise/english-demo-text)
+  (let [english-demo-text (exercise/english-demo-text)
         finnish-demo-text (string/lower-case (string/replace (subs (slurp "temp/text/kirjoja-ja-kirjailijoita.txt")
                                                                    5004 5100)
                                                              "\n" " "))
